@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Registration form</title>
+</head>
+
+<body>
+    <form action="/action_page.php">
+        <h1>Student Registration Form</h1>
+        <p>Please complete all required marked with an asterisk(*).</p>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="sid">Student ID:*</label>
+            <input type="text" id="sid" name="sid" required><br><br>
+            <label for="fname">Full Name:*</label>
+            <input type="text" id="fname" name="fname" required><br><br>
+            <label for="dob">Date of Birth:*</label>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <label for="email">Email Address:*</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"><br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" required>
+            <label for="other">Other</label>
+        </fieldset>
+        <fieldset>
+            <legend>Academic Information</legend>
+            <label for="class">Class/Grade:*</label>
+            <select id="class" name="'class" required>
+                <option value="select">--Select Grade--</option>
+                <option value="grade9" >Grade 9</option>
+                <option value="grade10">Grade 10</option>
+                <option value="grade11">Grade 11</option>
+                <option value="grade12">Grade 12</option>
+            </select><br><br>
+            <label for="sname">School Name:*</label>
+            <input type="text" id="sname" name="sname" required><br><br>
+            <label for="hobbies">Hobbies/Interests:</label>
+            <input type="checkbox" id="sports" name="sports" value="sports">
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="reading" name="reading" value="reading">
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="coding" name="coding" value="coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="art" name="art" value="art">
+            <label for="art">Art</label>
+            <input type="checkbox" id="music" name="music" value="music">
+            <label for="music">Music</label>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label for="homeadd">Home Address</label>
+            <textarea name="homeadd" row="10" cols="30" placeholder="Enter your full address..." required></textarea><br><br>
+            <label for="parentname">Parent/Guardian Name:</label>
+            <input type="text" id="parentname" name="parentname" required><br><br>
+            <label for="phoneno">Parent/Guardian Phone:</label>
+            <input type="tel" id="phoneno" name="phoneno" required><br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Terms and Conditions</legend>
+            <input type="checkbox" id="agree" name="agree" value="agree" required>
+            <label for="agree">I agree to the terms and conditions*</label>
+        </fieldset><br>
+        <input type="submit" value="Register Now">
+        <input type="reset" value="Clear Form">
+    </form>
+</body>
+
+</html>

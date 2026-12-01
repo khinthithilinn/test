@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>JavaScript Function</h1>
+        <p>You call function from events.</p>
+        <button onclick="showHello()">Click Me</button>
+        <p id="demo"></p>
+        <script>
+            function sayHello(){
+                return "Hello World";
+            }
+            function showHello(){
+                document.getElementById("demo").innerHTML=sayHello();
+            }
+        </script>
+        
+        <script>
+            function multiply(a,b){
+                return a*b;
+            }
+            let result=multiply(4,3);
+            document.getElementById("demo").innerHTML="The result is"+result;
+        </script>
+        
+    </body>
+</html>

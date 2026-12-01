@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-weight: bold;
+            background-color: antiquewhite;
+            font-family: Arial;
+            margin: 0;
+            color: black;
+            padding-bottom: 80px;
+            text-align: justify;
+        }
+
+        .header {
+            background-color: violet;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .move {
+            margin-left: 150px;
+        }
+
+        .menubar {
+            background-color: palevioletred;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menubar a {
+            color: black;
+            text-decoration: none;
+            padding: 20px 20px;
+        }
+
+        .menubar a:hover {
+            background-color: plum;
+        }
+
+        .container {
+            display: flex;
+            gap: 50px;
+        }
+
+        .body-container {
+            color: brown;
+            font-weight: bold;
+            background-color: whitesmoke;
+            padding: 10px;
+            border-radius: 5px;
+            width: 300px;
+
+        }
+
+        .footer {
+            font-weight: bold;
+            background-color: violet;
+            text-align: center;
+            padding: 5px;
+            bottom: 0;
+            width: 100%;
+            position: fixed;
+        }
+
+        .contact {
+            color: purple;
+            font-weight: bold;
+            line-height: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Delicious Bites Restaurant</h1>
+    </div>
+    <div class="menubar">
+        <a href="#about">About Us</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </div>
+    <div class="move">
+        <h2 id="about">About Us</h2>
+        <p style="color:brown">Welcome to Delicious Restaurant, where every dish is crafted to perfection. Enjoy a
+            unique blend of flavours
+            in a cozy atmosphere.
+        </p>
+
+        <h2 id="menu">Our Menu</h2>
+        <div class="container">
+            <div class="body-container">
+                <h2>Grilled Chicken</h2>
+                <p>Successful grilled chicken served with seasonal vegetables.</p>
+            </div>
+            <div class="body-container">
+                <h2>Pasta Primavera</h2>
+                <p>A classic pasta dish loaded with fresh vegetables and herbs.</p>
+            </div>
+            <div class="body-container">
+                <h2>Chocolate Cake</h2>
+                <p>Rich, moist chocolate cake- the perfect dessert.</p>
+            </div>
+        </div>
+        <h2 id="contact">Contact Us</h2>
+        <div class="contact">
+            <p>Address: 123 Foodie Lane, Gourmet City</p>
+            <p>Email: info@deliciousbites.com</p>
+            <p>Phone: (123)456-7890</p>
+        </div>
+    </div>
+    <div class="footer">
+        <p>&copy;2026 Delicious Bites Restaurant</p>
+    </div>
+</body>
+
+</html>
